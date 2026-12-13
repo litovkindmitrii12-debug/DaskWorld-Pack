@@ -1,10 +1,10 @@
-# DaskWorld resource pack 2.0
+# DaskWorld resource pack 2.1
 
-The DW panel uses frames sized for each menu (27, 45, or 54 slots). The standalone logo is removed; the DW crest remains part of the panel art. Player inventory and vanilla container textures remain unchanged.
+The DW menu panel now uses the supplied green frame art with the DW crest built into the frame. The standalone logo is removed, and the vanilla player inventory stays unchanged. Donation and selector menus use sparse layouts; listing menus keep a matching full grid where items need it.
 
-Download: https://raw.githubusercontent.com/litovkindmitrii12-debug/DaskWorld-Pack/dfb23696afe78eee22a556e3d3c7e2b0371f9478/DaskWorld-Pack-2.0.zip
+Download: https://raw.githubusercontent.com/litovkindmitrii12-debug/DaskWorld-Pack/a5d3d1d575a09b818c155493ebdb94d5727dbe32/DaskWorld-Pack-2.1.zip
 
-SHA-1: `733F37A382A65428F514C96C6DA69A85E5AA9F9A`
-Size: 1056981 bytes.
+SHA-1: `B79CFCE4CE8C3C126D9475763687535850A52849`
+Size: 1073445 bytes.
 
 This repository contains public client resources only; server settings and player data are not included.
