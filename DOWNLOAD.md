@@ -1,10 +1,10 @@
-# DaskWorld resource pack 1.4
+# DaskWorld resource pack 1.9
 
-The auction now uses a centered gray title plate with a larger DW crest. The tiny corner mark is removed from the other custom menu headers; the 1.3 menu, rank, and Guardian assets are preserved.
+The DW menu panel now matches the supplied green reference. The separate standalone logo is removed; the DW crest remains part of the panel art. The vanilla player inventory texture is preserved.
 
-Download: https://raw.githubusercontent.com/litovkindmitrii12-debug/DaskWorld-Pack/main/DaskWorld-Pack-1.4.zip
+Download: https://raw.githubusercontent.com/litovkindmitrii12-debug/DaskWorld-Pack/4db703e5460992dc92a6e97fcbf37a602aa1a493/DaskWorld-Pack-1.9.zip
 
-SHA-1: `449968f2b3f57c6ac4ebdbc218ca677e05281a26`
-Size: 706613 bytes.
+SHA-1: `5D42001BE672A7464DFA1A5C68E69BC98F7F0872`
+Size: 1056994 bytes.
 
 This repository contains public client resources only; server settings and player data are not included.
